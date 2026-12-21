@@ -4,8 +4,7 @@ Comparison of eight classification algorithms for predicting stroke from patient
 
 ## Context
 University Machine Learning group project.
-**My contribution:** [describe the parts you did]
-**Team:** [names, if they agree]
+**Team:** Milena Sargsyan (BSDS, AUA), Sona Avagyan (BSCS, AUA)
 
 ## Dataset
 [Stroke Prediction Dataset](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset) from Kaggle: 5,110 patients, 10 predictive features. Only 249 patients (4.9%) had a stroke.
