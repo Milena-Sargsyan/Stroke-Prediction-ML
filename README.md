@@ -39,3 +39,5 @@ We selected **logistic regression**: it had the highest ROC-AUC and caught 80% o
 1. Download the CSV from Kaggle into a `data/` folder.
 2. `pip install -r requirements.txt`
 3. `jupyter notebook Group_project.ipynb`, then run all cells.
+
+📊 [Presentation slides](presentation.pdf)
