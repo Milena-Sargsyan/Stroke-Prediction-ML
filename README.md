@@ -3,7 +3,8 @@
 Comparison of eight classification algorithms for predicting stroke from patient health and demographic data.
 
 ## Context
-University Machine Learning group project.
+Machine Learning Group Project in the scope of CS 251 Machine Learning course at the American University of Armenia.
+
 **Team:** Milena Sargsyan (BSDS, AUA), Sona Avagyan (BSCS, AUA).
 
 ## Dataset
